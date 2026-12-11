@@ -12,7 +12,7 @@ Modules about opening, touring, and closing AnVIL platforms
 
 :::: {.borrowed_chunk}
 ```{r, echo = FALSE, results='asis'}
-cow::borrow_chapter(
+ottrpal::borrow_chapter(
   doc_path = "child/_child_jupyter_video.Rmd",
   repo_name = "jhudsl/AnVIL_Template"
 )
@@ -23,7 +23,7 @@ cow::borrow_chapter(
 
 :::: {.borrowed_chunk}
 ```{r, echo = FALSE, results='asis'}
-cow::borrow_chapter(
+ottrpal::borrow_chapter(
   doc_path = "child/_child_jupyter_launch.Rmd",
   repo_name = "jhudsl/AnVIL_Template"
 )
@@ -34,7 +34,7 @@ cow::borrow_chapter(
 
 :::: {.borrowed_chunk}
 ```{r, echo = FALSE, results='asis'}
-cow::borrow_chapter(
+ottrpal::borrow_chapter(
   doc_path = "child/_child_galaxy_video.Rmd",
   repo_name = "jhudsl/AnVIL_Template"
 )
@@ -45,7 +45,7 @@ cow::borrow_chapter(
 
 :::: {.borrowed_chunk}
 ```{r, echo = FALSE, results='asis'}
-cow::borrow_chapter(
+ottrpal::borrow_chapter(
   doc_path = "child/_child_galaxy_start.Rmd",
   repo_name = "jhudsl/AnVIL_Template"
 )
@@ -56,7 +56,7 @@ cow::borrow_chapter(
 
 :::: {.borrowed_chunk}
 ```{r, echo = FALSE, results='asis'}
-cow::borrow_chapter(
+ottrpal::borrow_chapter(
   doc_path = "child/_child_galaxy_navigate.Rmd",
   repo_name = "jhudsl/AnVIL_Template"
 )
@@ -67,7 +67,7 @@ cow::borrow_chapter(
 
 :::: {.borrowed_chunk}
 ```{r, echo = FALSE, results='asis'}
-cow::borrow_chapter(
+ottrpal::borrow_chapter(
   doc_path = "child/_child_galaxy_delete.Rmd",
   repo_name = "jhudsl/AnVIL_Template"
 )
@@ -78,7 +78,7 @@ cow::borrow_chapter(
 
 :::: {.borrowed_chunk}
 ```{r, echo = FALSE, results='asis'}
-cow::borrow_chapter(
+ottrpal::borrow_chapter(
   doc_path = "child/_child_rstudio_video.Rmd",
   repo_name = "jhudsl/AnVIL_Template"
 )
@@ -87,20 +87,43 @@ cow::borrow_chapter(
 
 ## Launching RStudio
 
+## Pausing vs. Deleting cloud environments
+
+These instructions can be customized by setting the following variables in `AnVIL_module_settings` before running `ottrpal::borrow_chapter()`:
+
+- `include_cost_warning`: (bool) whether or not to include a warning about being careful when configuring your cloud environment to avoid excessive costs. Defaults to TRUE.
+- `include_open_workspace`: (bool) whether to include instructions to open a workspace before launching RStudio. Defaults to TRUE.
+
+### Default settings
+
 :::: {.borrowed_chunk}
 ```{r, echo = FALSE, results='asis'}
-cow::borrow_chapter(
+ottrpal::borrow_chapter(
   doc_path = "child/_child_rstudio_launch.Rmd",
+  branch = "update-rstudio-launch",
   repo_name = "jhudsl/AnVIL_Template"
 )
 ```
 ::::
 
+### With warning and workspace instructions turned off
+
+```
+AnVIL_module_settings <- list(include_cost_warning = TRUE, include_open_workspace = TRUE)
+ottrpal::borrow_chapter(
+  doc_path = "child/_child_rstudio_launch.Rmd",
+  branch = "update-rstudio-launch",
+  repo_name = "jhudsl/AnVIL_Template"
+)
+```
+
+
+
 ## Touring RStudio
 
 :::: {.borrowed_chunk}
 ```{r, echo = FALSE, results='asis'}
-cow::borrow_chapter(
+ottrpal::borrow_chapter(
   doc_path = "child/_child_rstudio_tour.Rmd",
   repo_name = "jhudsl/AnVIL_Template"
 )
@@ -111,7 +134,7 @@ cow::borrow_chapter(
 
 :::: {.borrowed_chunk}
 ```{r, echo = FALSE, results='asis'}
-cow::borrow_chapter(
+ottrpal::borrow_chapter(
   doc_path = "child/_child_rstudio_pause.Rmd",
   repo_name = "jhudsl/AnVIL_Template"
 )
@@ -122,7 +145,7 @@ cow::borrow_chapter(
 
 :::: {.borrowed_chunk}
 ```{r, echo = FALSE, results='asis'}
-cow::borrow_chapter(
+ottrpal::borrow_chapter(
   doc_path = "child/_child_rstudio_delete.Rmd",
   repo_name = "jhudsl/AnVIL_Template"
 )
@@ -140,7 +163,7 @@ These instructions can be customized by setting the following variables in `AnVI
 
 ```
 AnVIL_module_settings <- list(include_pd_details = TRUE)
-cow::borrow_chapter(
+ottrpal::borrow_chapter(
   doc_path = "child/_child_cloud_environment_pause_vs_delete.Rmd",
   repo_name = "jhudsl/AnVIL_Template"
 )
@@ -149,7 +172,7 @@ cow::borrow_chapter(
 :::: {.borrowed_chunk}
 ```{r, echo = FALSE, results='asis'}
 AnVIL_module_settings <- list(include_pd_details = TRUE)
-cow::borrow_chapter(
+ottrpal::borrow_chapter(
   doc_path = "child/_child_cloud_environment_pause_vs_delete.Rmd",
   repo_name = "jhudsl/AnVIL_Template"
 )
@@ -160,7 +183,7 @@ cow::borrow_chapter(
 
 ```
 AnVIL_module_settings <- list(cloud_environment = "RStudio")
-cow::borrow_chapter(
+ottrpal::borrow_chapter(
   doc_path = "child/_child_cloud_environment_pause_vs_delete.Rmd",
   repo_name = "jhudsl/AnVIL_Template"
 )
@@ -170,7 +193,7 @@ cow::borrow_chapter(
 ```{r, echo = FALSE, results='asis'}
 AnVIL_module_settings <- list(cloud_environment = "RStudio")
 
-cow::borrow_chapter(
+ottrpal::borrow_chapter(
   doc_path = "child/_child_cloud_environment_pause_vs_delete.Rmd",
   repo_name = "jhudsl/AnVIL_Template"
 )
