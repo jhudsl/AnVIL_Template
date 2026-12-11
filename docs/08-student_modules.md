@@ -47,7 +47,7 @@ It is *very important* that you share the Google account you will be using to ac
 
 ## Student instructions for cloning a Workspace
 
-These instructions can be customized to a specific workspace by setting certain variables before running `cow::borrow_chapter()`.  If these variables have not been set, reasonable defaults are provided (e.g. "ask your instructor").
+These instructions can be customized to a specific workspace by setting certain variables before running `ottrpal::borrow_chapter()`.  If these variables have not been set, reasonable defaults are provided (e.g. "ask your instructor").
 
 ### With no variables set:
 
@@ -163,7 +163,7 @@ To clone an AnVIL Workspace:
 
 The module below is specially customized for students, allowing you to give more specific instructions on the settings for their Jupyter environment.  There are several other general purpose modules that may also be useful for students (e.g. Pausing Jupyter, Deleting Jupyter) that can be found in other chapters of this book.
 
-The following instructions can be customized by setting certain variables before running `cow::borrow_chapter()`. Developers should create these variables as a list `AnVIL_module_settings`. The following variables can be provided:
+The following instructions can be customized by setting certain variables before running `ottrpal::borrow_chapter()`. Developers should create these variables as a list `AnVIL_module_settings`. The following variables can be provided:
 
 - `audience` = Defaults to `general`, telling them to use the default Jupyter settings. If `audience` is set to `student`, it gives more specific instructions.
 - `docker_image` = Optional, it will tell them how to set the image.
@@ -179,7 +179,7 @@ AnVIL_module_settings <- list(
   audience = "student"
 )
 
-cow::borrow_chapter(
+ottrpal::borrow_chapter(
   doc_path = "child/_child_jupyter_launch.Rmd",
   repo_name = "jhudsl/AnVIL_Template"
 )
@@ -275,7 +275,7 @@ AnVIL_module_settings <- list(
   notebook_name = "Awesome_Notebook"
 )
 
-cow::borrow_chapter(
+ottrpal::borrow_chapter(
   doc_path = "child/_child_jupyter_launch.Rmd",
   repo_name = "jhudsl/AnVIL_Template"
 )
@@ -371,7 +371,7 @@ For this activity, you should launch Jupyter from your copy of the Workspace **M
 
 The module below is specially customized for students, allowing you to give more specific instructions on the settings for their RStudio environment.  There are several other general purpose modules that may also be useful for students (e.g. Pausing RStudio, Deleting RStudio) that can be found in other chapters of this book.
 
-The following instructions can be customized by setting certain variables before running `cow::borrow_chapter()`. Developers should create these variables as a list `AnVIL_module_settings`. The following variables can be provided:
+The following instructions can be customized by setting certain variables before running `ottrpal::borrow_chapter()`. Developers should create these variables as a list `AnVIL_module_settings`. The following variables can be provided:
 
 - `audience` = Defaults to `general`, telling them to use the default RStudio settings. If `audience` is set to `student`, it gives more specific instructions.
 - `docker_image` = Optional, it will tell them to open the customization dialogue and direct them on how to set the image.

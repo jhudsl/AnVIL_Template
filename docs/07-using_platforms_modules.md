@@ -200,13 +200,25 @@ The slides for this tutorial are are located [here](https://docs.google.com/pres
 
 ## Launching RStudio
 
+## Pausing vs. Deleting cloud environments
+
+These instructions can be customized by setting the following variables in `AnVIL_module_settings` before running `ottrpal::borrow_chapter()`:
+
+- `include_cost_warning`: (bool) whether or not to include a warning about being careful when configuring your cloud environment to avoid excessive costs. Defaults to TRUE.
+- `include_open_workspace`: (bool) whether to include instructions to open a workspace before launching RStudio. Defaults to TRUE.
+
+### Default settings
+
 :::: {.borrowed_chunk}
 
 :::{.warning}
+
 AnVIL is very versatile and can scale up to use very powerful cloud computers. It's very important that you select a cloud computing environment appropriate to your needs to avoid runaway costs.  If you are uncertain, start with the default settings; it is fairly easy to increase your compute resources later, if needed, but harder to scale down.
+
 :::
 
 Note that, in order to use RStudio, you must have access to a Terra Workspace with permission to compute (i.e. you must be a "Writer" or "Owner" of the Workspace).
+
 
 1. Open Terra - use a web browser to go to [`anvil.terra.bio`](https://anvil.terra.bio/)
 
@@ -214,9 +226,10 @@ Note that, in order to use RStudio, you must have access to a Terra Workspace wi
 
     <img src="07-using_platforms_modules_files/figure-html//1a35Mb8f0M-bQkBcHa1cyQc6YxXoBLtExCz96nv08vkA_g117989bd49c_0_150.png" alt="Screenshot of Terra drop-down menu.  The 'hamburger' button to extend the drop-down menu is highlighted, and the menu item 'Workspaces' is highlighted." width="100%" />
 
+
 1. Click on the name of your Workspace. You should be routed to a link that looks like: `https://anvil.terra.bio/#workspaces/<billing-project>/<workspace-name>`.
 
-1. Click on the cloud icon on the far right to access your Cloud Environment options.  If you don’t see this icon, you may need to scroll to the right.
+1. Within your Workspace, click on the cloud icon on the far right to access your Cloud Environment options.  If you don’t see this icon, you may need to scroll to the right.
 
     <img src="07-using_platforms_modules_files/figure-html//1a35Mb8f0M-bQkBcHa1cyQc6YxXoBLtExCz96nv08vkA_g14ea2db115d_0_22.png" alt="Screenshot of a Terra Workspace. The cloud icon to create a new cloud environment is highlighted." width="100%" />
 
@@ -271,6 +284,19 @@ For more information about configuring your RStudio environment, you can check t
 - [Cloud Environment FAQs](https://support.terra.bio/hc/en-us/articles/360057425291-Cloud-Environment-FAQs)
 :::
 ::::
+
+### With warning and workspace instructions turned off
+
+```
+AnVIL_module_settings <- list(include_cost_warning = TRUE, include_open_workspace = TRUE)
+ottrpal::borrow_chapter(
+  doc_path = "child/_child_rstudio_launch.Rmd",
+  branch = "update-rstudio-launch",
+  repo_name = "jhudsl/AnVIL_Template"
+)
+```
+
+
 
 ## Touring RStudio
 
@@ -420,7 +446,7 @@ These instructions can be customized by setting the following variables in `AnVI
 
 ```
 AnVIL_module_settings <- list(include_pd_details = TRUE)
-cow::borrow_chapter(
+ottrpal::borrow_chapter(
   doc_path = "child/_child_cloud_environment_pause_vs_delete.Rmd",
   repo_name = "jhudsl/AnVIL_Template"
 )
@@ -455,7 +481,7 @@ Some examples of when you might want to delete the environment but keep the pers
 
 ```
 AnVIL_module_settings <- list(cloud_environment = "RStudio")
-cow::borrow_chapter(
+ottrpal::borrow_chapter(
   doc_path = "child/_child_cloud_environment_pause_vs_delete.Rmd",
   repo_name = "jhudsl/AnVIL_Template"
 )

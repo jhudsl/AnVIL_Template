@@ -54,10 +54,13 @@ video-overview-on-using-rstudio
 objectives-2
 slides-2
 launching-rstudio
+pausing-vs.-deleting-cloud-environments
+default-settings
+with-warning-and-workspace-instructions-turned-off
 touring-rstudio
 pausing-rstudio
 deleting-rstudio
-pausing-vs.-deleting-cloud-environments
+pausing-vs.-deleting-cloud-environments-1
 generic-cloud-environment-with-pd-details
 rstudio-with-no-pd-details
 data-modules
