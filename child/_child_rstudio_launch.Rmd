@@ -41,7 +41,7 @@ cat ('\n1. In the drop-down menu on the left, navigate to "Workspaces". Click th
 ```
 
     ```{r, echo=FALSE, eval=AnVIL_module_settings$include_open_workspace, fig.alt="Screenshot of Terra drop-down menu.  The 'hamburger' button to extend the drop-down menu is highlighted, and the menu item 'Workspaces' is highlighted."}
-#ottrpal::include_slide("https://docs.google.com/presentation/d/1a35Mb8f0M-bQkBcHa1cyQc6YxXoBLtExCz96nv08vkA/edit#slide=id.g117989bd49c_0_150")
+ottrpal::include_slide("https://docs.google.com/presentation/d/1a35Mb8f0M-bQkBcHa1cyQc6YxXoBLtExCz96nv08vkA/edit#slide=id.g117989bd49c_0_150")
     ```
 
 ```{r, echo=FALSE, results='asis', eval=AnVIL_module_settings$include_open_workspace}
