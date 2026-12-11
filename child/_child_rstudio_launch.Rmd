@@ -1,27 +1,31 @@
 ```{r, include = FALSE}
 if (!exists("AnVIL_module_settings")) {
-  AnVIL_module_settings <- list(
-    audience = "general"
-    )
-} else if (is.null(AnVIL_module_settings$audience)) {
+  AnVIL_module_settings <- list()
+}
+if (is.null(AnVIL_module_settings$audience)) {
   AnVIL_module_settings$audience = "general"
 }
+if (is.null(AnVIL_module_settings$include_cost_warning)) {
+  AnVIL_module_settings$include_cost_warning = TRUE
+}
+
 ```
 
-```{r, include=FALSE}
+```{r, echo=FALSE, results='asis', eval=AnVIL_module_settings$include_cost_warning}
+
 # settings for warning about controlling costs
 # default
 AnVIL_module_settings$text <- "AnVIL is very versatile and can scale up to use very powerful cloud computers. It's very important that you select a cloud computing environment appropriate to your needs to avoid runaway costs.  If you are uncertain, start with the default settings; it is fairly easy to increase your compute resources later, if needed, but harder to scale down."
 
-
 if (AnVIL_module_settings$audience == "student") {
   AnVIL_module_settings$text <- "AnVIL is very versatile and can scale up to use very powerful cloud computers. It's very important that you select the cloud computing environment described here to avoid runaway costs."
 }
-```
 
-:::{.warning}
-`r AnVIL_module_settings$text`
-:::
+# put it in a callout box
+AnVIL_module_settings$text <- paste0(":::{.warning}\n\n", AnVIL_module_settings$text, "\n\n:::")
+
+cat(AnVIL_module_settings$text)
+```
 
 `r if( !(AnVIL_module_settings$audience == "student") ) {'Note that, in order to use RStudio, you must have access to a Terra Workspace with permission to compute (i.e. you must be a "Writer" or "Owner" of the Workspace).'}`
 
