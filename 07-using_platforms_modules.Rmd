@@ -107,7 +107,10 @@ ottrpal::borrow_chapter(
 ### With warning and workspace instructions turned off
 
 ```{r}
-AnVIL_module_settings <- list(include_cost_warning = TRUE, include_open_workspace = TRUE)
+AnVIL_module_settings <- list(
+  include_cost_warning = FALSE,
+  include_open_workspace = FALSE
+)
 ```
 
 :::: {.borrowed_chunk}
