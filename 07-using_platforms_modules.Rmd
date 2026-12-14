@@ -99,7 +99,6 @@ These instructions can be customized by setting the following variables in `AnVI
 ```{r, echo = FALSE, results='asis'}
 ottrpal::borrow_chapter(
   doc_path = "child/_child_rstudio_launch.Rmd",
-  branch = "update-rstudio-launch",
   repo_name = "jhudsl/AnVIL_Template"
 )
 ```
