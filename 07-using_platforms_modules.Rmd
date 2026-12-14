@@ -91,6 +91,7 @@ These instructions can be customized by setting the following variables in `AnVI
 
 - `include_cost_warning`: (bool) whether or not to include a warning about being careful when configuring your cloud environment to avoid excessive costs. Defaults to TRUE.
 - `include_open_workspace`: (bool) whether to include instructions to open a workspace before launching RStudio. Defaults to TRUE.
+- `include_permission_note`: (bool) whether to include a reminder that you need permission to compute in a Workspace. Defaults to TRUE.
 
 ### Default settings
 
@@ -109,6 +110,7 @@ ottrpal::borrow_chapter(
 ```{r}
 AnVIL_module_settings <- list(
   include_cost_warning = FALSE,
+  include_permission_note = FALSE,
   include_open_workspace = FALSE
 )
 ```
