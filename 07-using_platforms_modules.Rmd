@@ -87,8 +87,6 @@ ottrpal::borrow_chapter(
 
 ## Launching RStudio
 
-## Pausing vs. Deleting cloud environments
-
 These instructions can be customized by setting the following variables in `AnVIL_module_settings` before running `ottrpal::borrow_chapter()`:
 
 - `include_cost_warning`: (bool) whether or not to include a warning about being careful when configuring your cloud environment to avoid excessive costs. Defaults to TRUE.
@@ -108,15 +106,19 @@ ottrpal::borrow_chapter(
 
 ### With warning and workspace instructions turned off
 
-```
+```{r}
 AnVIL_module_settings <- list(include_cost_warning = TRUE, include_open_workspace = TRUE)
+```
+
+:::: {.borrowed_chunk}
+```{r, echo = FALSE, results='asis'}
 ottrpal::borrow_chapter(
   doc_path = "child/_child_rstudio_launch.Rmd",
   branch = "update-rstudio-launch",
   repo_name = "jhudsl/AnVIL_Template"
 )
 ```
-
+::::
 
 
 ## Touring RStudio
