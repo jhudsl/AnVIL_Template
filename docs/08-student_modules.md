@@ -10,6 +10,14 @@ Modules aimed at students in a course or workshop.
  
 :::: {.borrowed_chunk}
 
+```
+## Warning in ottrpal::borrow_chapter(doc_path =
+## "child/_child_student_create_account.Rmd", : jhudsl/AnVIL_Template was not
+## found in GitHub. Borrow chapter does not work with private repositories. Please
+## check that the repository exists and is public.
+```
+
+
 In order to run your analyses, you will use the [AnVIL cloud computing platform](https://anvilproject.org/).  The AnVIL (Analysis Visualization and Informatics Lab-space) platform is specially designed for analyzing biological data, and is used by scientists doing all sorts of biological research.
 
 :::{.notice}
@@ -47,11 +55,21 @@ It is *very important* that you share the Google account you will be using to ac
 
 ## Student instructions for cloning a Workspace
 
-These instructions can be customized to a specific workspace by setting certain variables before running `cow::borrow_chapter()`.  If these variables have not been set, reasonable defaults are provided (e.g. "ask your instructor").
+These instructions can be customized to a specific workspace by setting certain variables before running `ottrpal::borrow_chapter()`.  If these variables have not been set, reasonable defaults are provided (e.g. "ask your instructor").
 
 ### With no variables set:
 
 :::: {.borrowed_chunk}
+
+```
+## Warning in ottrpal::borrow_chapter(doc_path =
+## "child/_child_student_workspace_clone.Rmd", : jhudsl/AnVIL_Template was not
+## found in GitHub. Borrow chapter does not work with private repositories. Please
+## check that the repository exists and is public.
+```
+
+
+
 
 :::{.warning}
 This **will not work** until your instructor has given you permission to spend money to "rent" the computers that will power your analyses (by adding you to a "Billing Project").
@@ -108,6 +126,16 @@ To clone an AnVIL Workspace:
 
 :::: {.borrowed_chunk}
 
+```
+## Warning in ottrpal::borrow_chapter(doc_path =
+## "child/_child_student_workspace_clone.Rmd", : jhudsl/AnVIL_Template was not
+## found in GitHub. Borrow chapter does not work with private repositories. Please
+## check that the repository exists and is public.
+```
+
+
+
+
 :::{.warning}
 This **will not work** until your instructor has given you permission to spend money to "rent" the computers that will power your analyses (by adding you to a "Billing Project").
 :::
@@ -163,7 +191,7 @@ To clone an AnVIL Workspace:
 
 The module below is specially customized for students, allowing you to give more specific instructions on the settings for their Jupyter environment.  There are several other general purpose modules that may also be useful for students (e.g. Pausing Jupyter, Deleting Jupyter) that can be found in other chapters of this book.
 
-The following instructions can be customized by setting certain variables before running `cow::borrow_chapter()`. Developers should create these variables as a list `AnVIL_module_settings`. The following variables can be provided:
+The following instructions can be customized by setting certain variables before running `ottrpal::borrow_chapter()`. Developers should create these variables as a list `AnVIL_module_settings`. The following variables can be provided:
 
 - `audience` = Defaults to `general`, telling them to use the default Jupyter settings. If `audience` is set to `student`, it gives more specific instructions.
 - `docker_image` = Optional, it will tell them how to set the image.
@@ -179,13 +207,22 @@ AnVIL_module_settings <- list(
   audience = "student"
 )
 
-cow::borrow_chapter(
+ottrpal::borrow_chapter(
   doc_path = "child/_child_jupyter_launch.Rmd",
   repo_name = "jhudsl/AnVIL_Template"
 )
 ```
 
 :::: {.borrowed_chunk}
+
+```
+## Warning in ottrpal::borrow_chapter(doc_path =
+## "child/_child_jupyter_launch.Rmd", : jhudsl/AnVIL_Template was not found in
+## GitHub. Borrow chapter does not work with private repositories. Please check
+## that the repository exists and is public.
+```
+
+
 
 <!-- Callout box: warning about cloud costs-->
 
@@ -275,13 +312,22 @@ AnVIL_module_settings <- list(
   notebook_name = "Awesome_Notebook"
 )
 
-cow::borrow_chapter(
+ottrpal::borrow_chapter(
   doc_path = "child/_child_jupyter_launch.Rmd",
   repo_name = "jhudsl/AnVIL_Template"
 )
 ```
 
 :::: {.borrowed_chunk}
+
+```
+## Warning in ottrpal::borrow_chapter(doc_path =
+## "child/_child_jupyter_launch.Rmd", : jhudsl/AnVIL_Template was not found in
+## GitHub. Borrow chapter does not work with private repositories. Please check
+## that the repository exists and is public.
+```
+
+
 
 <!-- Callout box: warning about cloud costs-->
 
@@ -371,7 +417,7 @@ For this activity, you should launch Jupyter from your copy of the Workspace **M
 
 The module below is specially customized for students, allowing you to give more specific instructions on the settings for their RStudio environment.  There are several other general purpose modules that may also be useful for students (e.g. Pausing RStudio, Deleting RStudio) that can be found in other chapters of this book.
 
-The following instructions can be customized by setting certain variables before running `cow::borrow_chapter()`. Developers should create these variables as a list `AnVIL_module_settings`. The following variables can be provided:
+The following instructions can be customized by setting certain variables before running `ottrpal::borrow_chapter()`. Developers should create these variables as a list `AnVIL_module_settings`. The following variables can be provided:
 
 - `audience` = Defaults to `general`, telling them to use the default RStudio settings. If `audience` is set to `student`, it gives more specific instructions.
 - `docker_image` = Optional, it will tell them to open the customization dialogue and direct them on how to set the image.
@@ -381,10 +427,23 @@ The following instructions can be customized by setting certain variables before
 
 :::: {.borrowed_chunk}
 
+```
+## Warning in ottrpal::borrow_chapter(doc_path =
+## "child/_child_rstudio_launch.Rmd", : jhudsl/AnVIL_Template was not found in
+## GitHub. Borrow chapter does not work with private repositories. Please check
+## that the repository exists and is public.
+```
+
+
+
+
 :::{.warning}
+
 AnVIL is very versatile and can scale up to use very powerful cloud computers. It's very important that you select the cloud computing environment described here to avoid runaway costs.
+
 :::
 
+Note that, in order to use RStudio, you must have access to a Terra Workspace with permission to compute (i.e. you must be a "Writer" or "Owner" of the Workspace).
 
 
 1. Open Terra - use a web browser to go to [`anvil.terra.bio`](https://anvil.terra.bio/)
@@ -393,9 +452,10 @@ AnVIL is very versatile and can scale up to use very powerful cloud computers. I
 
     <img src="08-student_modules_files/figure-html//1a35Mb8f0M-bQkBcHa1cyQc6YxXoBLtExCz96nv08vkA_g117989bd49c_0_150.png" alt="Screenshot of Terra drop-down menu.  The 'hamburger' button to extend the drop-down menu is highlighted, and the menu item 'Workspaces' is highlighted." width="100%" />
 
+
 1. Click on the name of your Workspace. You should be routed to a link that looks like: `https://anvil.terra.bio/#workspaces/<billing-project>/<workspace-name>`.
 
-1. Click on the cloud icon on the far right to access your Cloud Environment options.  If you don’t see this icon, you may need to scroll to the right.
+1. Within your Workspace, click on the cloud icon on the far right to access your Cloud Environment options.  If you don’t see this icon, you may need to scroll to the right.
 
     <img src="08-student_modules_files/figure-html//1a35Mb8f0M-bQkBcHa1cyQc6YxXoBLtExCz96nv08vkA_g14ea2db115d_0_22.png" alt="Screenshot of a Terra Workspace. The cloud icon to create a new cloud environment is highlighted." width="100%" />
 
@@ -455,10 +515,23 @@ For more information about configuring your RStudio environment, you can check t
 
 :::: {.borrowed_chunk}
 
+```
+## Warning in ottrpal::borrow_chapter(doc_path =
+## "child/_child_rstudio_launch.Rmd", : jhudsl/AnVIL_Template was not found in
+## GitHub. Borrow chapter does not work with private repositories. Please check
+## that the repository exists and is public.
+```
+
+
+
+
 :::{.warning}
+
 AnVIL is very versatile and can scale up to use very powerful cloud computers. It's very important that you select the cloud computing environment described here to avoid runaway costs.
+
 :::
 
+Note that, in order to use RStudio, you must have access to a Terra Workspace with permission to compute (i.e. you must be a "Writer" or "Owner" of the Workspace).
 
 
 1. Open Terra - use a web browser to go to [`anvil.terra.bio`](https://anvil.terra.bio/)
@@ -467,9 +540,10 @@ AnVIL is very versatile and can scale up to use very powerful cloud computers. I
 
     <img src="08-student_modules_files/figure-html//1a35Mb8f0M-bQkBcHa1cyQc6YxXoBLtExCz96nv08vkA_g117989bd49c_0_150.png" alt="Screenshot of Terra drop-down menu.  The 'hamburger' button to extend the drop-down menu is highlighted, and the menu item 'Workspaces' is highlighted." width="100%" />
 
+
 1. Click on the name of your Workspace. You should be routed to a link that looks like: `https://anvil.terra.bio/#workspaces/<billing-project>/<workspace-name>`.
 
-1. Click on the cloud icon on the far right to access your Cloud Environment options.  If you don’t see this icon, you may need to scroll to the right.
+1. Within your Workspace, click on the cloud icon on the far right to access your Cloud Environment options.  If you don’t see this icon, you may need to scroll to the right.
 
     <img src="08-student_modules_files/figure-html//1a35Mb8f0M-bQkBcHa1cyQc6YxXoBLtExCz96nv08vkA_g14ea2db115d_0_22.png" alt="Screenshot of a Terra Workspace. The cloud icon to create a new cloud environment is highlighted." width="100%" />
 

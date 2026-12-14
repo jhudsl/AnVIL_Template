@@ -8,6 +8,14 @@ Joining a team on AnVIL.
 
 :::: {.borrowed_chunk}
 
+```
+## Warning in ottrpal::borrow_chapter(doc_path =
+## "child/_child_create_account.Rmd", : jhudsl/AnVIL_Template was not found in
+## GitHub. Borrow chapter does not work with private repositories. Please check
+## that the repository exists and is public.
+```
+
+
 <img src="06-onboarding_modules_files/figure-html//1HHoj4mEznAlnMwRGvCEPuBJ_BcJ_VUA6QVrKQ8QjbH0_h7f1584c83e5b39bd_0_176.png" alt="Diagram showing the 3 steps for signing up for AnVIL: 1. Google Chrome, 2. AnVIL account (on Terra), and 3. Billing Project." width="80%" style="display: block; margin: auto;" />
 
 
@@ -30,6 +38,14 @@ This is split out as a separate child doc so that you can choose whether or not 
 
 :::: {.borrowed_chunk}
 
+```
+## Warning in ottrpal::borrow_chapter(doc_path =
+## "child/_child_create_account_faq.Rmd", : jhudsl/AnVIL_Template was not found in
+## GitHub. Borrow chapter does not work with private repositories. Please check
+## that the repository exists and is public.
+```
+
+
 1. **Can I use a regular gmail account (not associated with an institution)?**
     - A regular gmail account will be fine for workshops like AnVIL 101, but an institutional email is required to make use of certain AnVIL features, including most AnVIL datasets. To comply with [NIH data security requirements](https://support.terra.bio/hc/en-us/community/posts/35674059053211-New-NIH-external-identity-restrictions-for-NIH-controlled-access-data), unaffiliated email accounts (such as gmail.com) CANNOT be given access to controlled-access data. We recommend using an institutional account if possible. See this [Service Announcement](https://support.terra.bio/hc/en-us/articles/56479513867035-Service-Notification-Oct-7-2026-NIH-Researcher-Auth-Services-RAS) from Terra for more details about CADR-compliant email addresses.
 2. **Why do I need a Billing Project?**
@@ -39,6 +55,14 @@ This is split out as a separate child doc so that you can choose whether or not 
 ## [old] Create Google Account
 
 Note that this child doc is considered deprecated. Prefer `_child_create_account.Rmd` going forward.
+
+
+```
+## Warning in ottrpal::borrow_chapter(doc_path =
+## "child/_child_google_create_account.Rmd", : jhudsl/AnVIL_Template was not found
+## in GitHub. Borrow chapter does not work with private repositories. Please check
+## that the repository exists and is public.
+```
 
 
 ::: {.warning}

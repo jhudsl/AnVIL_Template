@@ -10,6 +10,15 @@ Modules about opening, touring, and closing AnVIL platforms
 
 :::: {.borrowed_chunk}
 
+```
+## Warning in ottrpal::borrow_chapter(doc_path = "child/_child_jupyter_video.Rmd",
+## : jhudsl/AnVIL_Template was not found in GitHub. Borrow chapter does not work
+## with private repositories. Please check that the repository exists and is
+## public.
+```
+
+
+
 Here is a video tutorial that describes the basics of using Jupyter Notebook on AnVIL.
 
 <iframe src="https://drive.google.com/file/d/1ZhPYFy4zuAHhPhF6T4pUgSReBmPJM-wg/preview" width="640" height="360" allow="autoplay"></iframe>
@@ -28,6 +37,15 @@ The slides for this tutorial are are located [here](https://docs.google.com/pres
 ## Launching Jupyter
 
 :::: {.borrowed_chunk}
+
+```
+## Warning in ottrpal::borrow_chapter(doc_path =
+## "child/_child_jupyter_launch.Rmd", : jhudsl/AnVIL_Template was not found in
+## GitHub. Borrow chapter does not work with private repositories. Please check
+## that the repository exists and is public.
+```
+
+
 
 <!-- Callout box: warning about cloud costs-->
 
@@ -109,6 +127,15 @@ Note that, in order to use Jupyter, **you must have access to a Terra Workspace 
 
 :::: {.borrowed_chunk}
 
+```
+## Warning in ottrpal::borrow_chapter(doc_path = "child/_child_galaxy_video.Rmd",
+## : jhudsl/AnVIL_Template was not found in GitHub. Borrow chapter does not work
+## with private repositories. Please check that the repository exists and is
+## public.
+```
+
+
+
 Here is a video tutorial that describes the basics of using Galaxy on AnVIL.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/9TEVu7QobOo?si=a1IR17kSNUs4bTaD" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -127,6 +154,14 @@ The slides for this tutorial are are located [here](https://docs.google.com/pres
 ## Starting Galaxy
 
 :::: {.borrowed_chunk}
+
+```
+## Warning in ottrpal::borrow_chapter(doc_path = "child/_child_galaxy_start.Rmd",
+## : jhudsl/AnVIL_Template was not found in GitHub. Borrow chapter does not work
+## with private repositories. Please check that the repository exists and is
+## public.
+```
+
 
 Note that, in order to use Galaxy, you must have access to a Terra Workspace with permission to compute (i.e. you must be a "Writer" or "Owner" of the Workspace).
 
@@ -147,6 +182,15 @@ Click on "Open Galaxy" when the environment is ready.
 
 :::: {.borrowed_chunk}
 
+```
+## Warning in ottrpal::borrow_chapter(doc_path =
+## "child/_child_galaxy_navigate.Rmd", : jhudsl/AnVIL_Template was not found in
+## GitHub. Borrow chapter does not work with private repositories. Please check
+## that the repository exists and is public.
+```
+
+
+
 Notice the three main sections.
 
 **Tools** - These are all of the bioinformatics tool packages available for you to use.
@@ -163,6 +207,15 @@ On the welcome page, there are links to tutorials. You may try these out on your
 ## Deleting Galaxy
 
 :::: {.borrowed_chunk}
+
+```
+## Warning in ottrpal::borrow_chapter(doc_path = "child/_child_galaxy_delete.Rmd",
+## : jhudsl/AnVIL_Template was not found in GitHub. Borrow chapter does not work
+## with private repositories. Please check that the repository exists and is
+## public.
+```
+
+
 
 Once you are done with your activity, you’ll need to shut down your Galaxy cloud environment. This frees up the cloud resources for others and minimizes computing cost. The following steps will delete your work, so make sure you are completely finished at this point. Otherwise, you will have to repeat your work from the previous steps.
 
@@ -183,6 +236,15 @@ Finally, select "Delete everything, including persistent disk". Make sure you ar
 
 :::: {.borrowed_chunk}
 
+```
+## Warning in ottrpal::borrow_chapter(doc_path = "child/_child_rstudio_video.Rmd",
+## : jhudsl/AnVIL_Template was not found in GitHub. Borrow chapter does not work
+## with private repositories. Please check that the repository exists and is
+## public.
+```
+
+
+
 Here is a video tutorial that describes the basics of using RStudio on AnVIL.
 
 <iframe src="https://drive.google.com/file/d/1v72ZG8JIRDUaewFQgGfcCO_qoM4eYmYX/preview" width="640" height="360" allow="autoplay"></iframe>
@@ -200,13 +262,34 @@ The slides for this tutorial are are located [here](https://docs.google.com/pres
 
 ## Launching RStudio
 
+These instructions can be customized by setting the following variables in `AnVIL_module_settings` before running `ottrpal::borrow_chapter()`:
+
+- `include_cost_warning`: (bool) whether or not to include a warning about being careful when configuring your cloud environment to avoid excessive costs. Defaults to TRUE.
+- `include_open_workspace`: (bool) whether to include instructions to open a workspace before launching RStudio. Defaults to TRUE.
+- `include_permission_note`: (bool) whether to include a reminder that you need permission to compute in a Workspace. Defaults to TRUE.
+
+### Default settings
+
 :::: {.borrowed_chunk}
 
+```
+## Warning in ottrpal::borrow_chapter(doc_path =
+## "child/_child_rstudio_launch.Rmd", : jhudsl/AnVIL_Template was not found in
+## GitHub. Borrow chapter does not work with private repositories. Please check
+## that the repository exists and is public.
+```
+
+
+
+
 :::{.warning}
+
 AnVIL is very versatile and can scale up to use very powerful cloud computers. It's very important that you select a cloud computing environment appropriate to your needs to avoid runaway costs.  If you are uncertain, start with the default settings; it is fairly easy to increase your compute resources later, if needed, but harder to scale down.
+
 :::
 
 Note that, in order to use RStudio, you must have access to a Terra Workspace with permission to compute (i.e. you must be a "Writer" or "Owner" of the Workspace).
+
 
 1. Open Terra - use a web browser to go to [`anvil.terra.bio`](https://anvil.terra.bio/)
 
@@ -214,9 +297,10 @@ Note that, in order to use RStudio, you must have access to a Terra Workspace wi
 
     <img src="07-using_platforms_modules_files/figure-html//1a35Mb8f0M-bQkBcHa1cyQc6YxXoBLtExCz96nv08vkA_g117989bd49c_0_150.png" alt="Screenshot of Terra drop-down menu.  The 'hamburger' button to extend the drop-down menu is highlighted, and the menu item 'Workspaces' is highlighted." width="100%" />
 
+
 1. Click on the name of your Workspace. You should be routed to a link that looks like: `https://anvil.terra.bio/#workspaces/<billing-project>/<workspace-name>`.
 
-1. Click on the cloud icon on the far right to access your Cloud Environment options.  If you don’t see this icon, you may need to scroll to the right.
+1. Within your Workspace, click on the cloud icon on the far right to access your Cloud Environment options.  If you don’t see this icon, you may need to scroll to the right.
 
     <img src="07-using_platforms_modules_files/figure-html//1a35Mb8f0M-bQkBcHa1cyQc6YxXoBLtExCz96nv08vkA_g14ea2db115d_0_22.png" alt="Screenshot of a Terra Workspace. The cloud icon to create a new cloud environment is highlighted." width="100%" />
 
@@ -272,9 +356,99 @@ For more information about configuring your RStudio environment, you can check t
 :::
 ::::
 
+### With warning, permission note, and workspace instructions turned off
+
+
+``` r
+AnVIL_module_settings <- list(
+  include_cost_warning = FALSE,
+  include_permission_note = FALSE,
+  include_open_workspace = FALSE
+)
+```
+
+:::: {.borrowed_chunk}
+
+```
+## Warning in ottrpal::borrow_chapter(doc_path =
+## "child/_child_rstudio_launch.Rmd", : jhudsl/AnVIL_Template was not found in
+## GitHub. Borrow chapter does not work with private repositories. Please check
+## that the repository exists and is public.
+```
+
+    
+
+
+
+1. Within your Workspace, click on the cloud icon on the far right to access your Cloud Environment options.  If you don’t see this icon, you may need to scroll to the right.
+
+    <img src="07-using_platforms_modules_files/figure-html//1a35Mb8f0M-bQkBcHa1cyQc6YxXoBLtExCz96nv08vkA_g14ea2db115d_0_22.png" alt="Screenshot of a Terra Workspace. The cloud icon to create a new cloud environment is highlighted." width="100%" />
+
+1. In the dialogue box, click the "Settings" button under RStudio.
+
+    <img src="07-using_platforms_modules_files/figure-html//1a35Mb8f0M-bQkBcHa1cyQc6YxXoBLtExCz96nv08vkA_g14ea2db115d_0_18.png" alt="Screenshot of the Cloud Environment Details dialogue box. The Settings button under RStudio is highlighted." width="100%" />
+
+1. You will see some configuration options for the RStudio cloud environment, and a list of costs because it costs a small amount of money to use cloud computing.
+
+    <img src="07-using_platforms_modules_files/figure-html//1a35Mb8f0M-bQkBcHa1cyQc6YxXoBLtExCz96nv08vkA_g256428d32e5_0_10.png" alt="Screenshot of the RStudio Cloud Environment dialogue box. The cost to run the environment is highlighted." width="100%" />
+
+
+
+1. Configure any settings you need for your cloud environment.  If you are uncertain about what you need, the default configuration is a reasonable, cost-conservative choice.  It is fairly easy to increase your compute resources later, if needed, but harder to scale down. Scroll down and click the "CREATE" button when you are satisfied with your setup.
+
+    <img src="07-using_platforms_modules_files/figure-html//1a35Mb8f0M-bQkBcHa1cyQc6YxXoBLtExCz96nv08vkA_g256428d32e5_0_16.png" alt="Screenshot of the RStudio Cloud Environment dialogue box. The 'CREATE' button is highlighted." width="100%" />
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+1. The dialogue box will close and you will be returned to your Workspace.  You can see the status of your cloud environment by hovering over the RStudio icon.  It will take a few minutes for Terra to request computers and install software.
+
+    <img src="07-using_platforms_modules_files/figure-html//1a35Mb8f0M-bQkBcHa1cyQc6YxXoBLtExCz96nv08vkA_g14ea2db115d_0_91.png" alt="Screenshot of a Terra Workspace. The hovertext for the RStudio icon is highlighted, and indicates that the status of the environment is 'Creating'." width="100%" />
+
+1. When your environment is ready, its status will change to "Running".  Click on the RStudio logo to open a new dialogue box that will let you launch RStudio.
+
+    <img src="07-using_platforms_modules_files/figure-html//1a35Mb8f0M-bQkBcHa1cyQc6YxXoBLtExCz96nv08vkA_g14ea2db115d_0_95.png" alt="Screenshot of a Terra Workspace. The hovertext for the RStudio icon is highlighted, and indicates that the status of the environment is 'Running'." width="100%" />
+    
+1. Click the launch icon to open RStudio.  This is also where you can pause, modify, or delete your environment when needed.
+
+    <img src="07-using_platforms_modules_files/figure-html//1a35Mb8f0M-bQkBcHa1cyQc6YxXoBLtExCz96nv08vkA_g14ea2db115d_0_99.png" alt="Screenshot of the RStudio Environment Details dialogue box. The 'Open' button is highlighted." width="100%" />
+
+1. You should now see the RStudio interface with information about the version printed to the console.
+
+    <img src="07-using_platforms_modules_files/figure-html//1a35Mb8f0M-bQkBcHa1cyQc6YxXoBLtExCz96nv08vkA_g14ea2db115d_0_103.png" alt="Screenshot of the RStudio environment interface." width="100%" />
+
+:::{.dictionary}
+For more information about configuring your RStudio environment, you can check the Terra docs:
+
+- [Starting and customizing your RStudio app](https://support.terra.bio/hc/en-us/articles/360058138632-Starting-and-customizing-your-RStudio-app)
+- [What packages are installed on preconfigured Cloud Environments?](https://support.terra.bio/hc/en-us/articles/360060989111-What-packages-are-installed-on-preconfigured-Cloud-Environments)
+- [Preconfigure a Cloud Environment with a startup script](https://support.terra.bio/hc/en-us/articles/360058193872-Preconfigure-a-Cloud-Environment-with-a-startup-script)
+- [Cloud Environment FAQs](https://support.terra.bio/hc/en-us/articles/360057425291-Cloud-Environment-FAQs)
+:::
+::::
+
+
 ## Touring RStudio
 
 :::: {.borrowed_chunk}
+
+```
+## Warning in ottrpal::borrow_chapter(doc_path = "child/_child_rstudio_tour.Rmd",
+## : jhudsl/AnVIL_Template was not found in GitHub. Borrow chapter does not work
+## with private repositories. Please check that the repository exists and is
+## public.
+```
+
+
 
 Next, we will be using RStudio and the package `Glimma` to create interactive plots. See [this vignette](https://bioconductor.org/packages/release/bioc/vignettes/Glimma/inst/doc/limma_edger.html) for more information.
 
@@ -357,6 +531,14 @@ The example in this walkthrough uses data from an imported R package.
 
 :::: {.borrowed_chunk}
 
+```
+## Warning in ottrpal::borrow_chapter(doc_path = "child/_child_rstudio_pause.Rmd",
+## : jhudsl/AnVIL_Template was not found in GitHub. Borrow chapter does not work
+## with private repositories. Please check that the repository exists and is
+## public.
+```
+
+
 When you are not actively performing an analysis (but will be returning soon), you should “pause” your cloud environment to minimize costs. This will release the CPU and memory resources for other people to use. Your files will be saved and will continue to accrue a small storage cost.
 
 Before pausing, it’s a good idea to transfer any important files out of your cloud environment. While a paused environment does preserve your files, it has no backup mechanism, so if anything happens to your cloud environment those files will be lost. If there is anything you would like to save permanently, it’s a good idea to copy it to another location, such as the Workspace bucket, GitHub, or your local machine.
@@ -387,6 +569,15 @@ You can also pause your cloud environment(s) at https://anvil.terra.bio/#cluster
 ## Deleting RStudio
 
 :::: {.borrowed_chunk}
+
+```
+## Warning in ottrpal::borrow_chapter(doc_path =
+## "child/_child_rstudio_delete.Rmd", : jhudsl/AnVIL_Template was not found in
+## GitHub. Borrow chapter does not work with private repositories. Please check
+## that the repository exists and is public.
+```
+
+
 
 1. Pausing your cloud environment only temporarily stops your work. When you are ready to delete the cloud environment, click on the RStudio icon on the right-hand side and select “Settings”.  If you don’t see this icon, you may need to scroll to the right.
 
@@ -420,13 +611,23 @@ These instructions can be customized by setting the following variables in `AnVI
 
 ```
 AnVIL_module_settings <- list(include_pd_details = TRUE)
-cow::borrow_chapter(
+ottrpal::borrow_chapter(
   doc_path = "child/_child_cloud_environment_pause_vs_delete.Rmd",
   repo_name = "jhudsl/AnVIL_Template"
 )
 ```
 
 :::: {.borrowed_chunk}
+
+```
+## Warning in ottrpal::borrow_chapter(doc_path =
+## "child/_child_cloud_environment_pause_vs_delete.Rmd", : jhudsl/AnVIL_Template
+## was not found in GitHub. Borrow chapter does not work with private
+## repositories. Please check that the repository exists and is public.
+```
+
+
+
 
 Cloud computing costs are based on the amount of time you use the computing resources, so it's important to clean up after yourself when you're done, and not just leave the computers running.
 
@@ -455,13 +656,23 @@ Some examples of when you might want to delete the environment but keep the pers
 
 ```
 AnVIL_module_settings <- list(cloud_environment = "RStudio")
-cow::borrow_chapter(
+ottrpal::borrow_chapter(
   doc_path = "child/_child_cloud_environment_pause_vs_delete.Rmd",
   repo_name = "jhudsl/AnVIL_Template"
 )
 ```
 
 :::: {.borrowed_chunk}
+
+```
+## Warning in ottrpal::borrow_chapter(doc_path =
+## "child/_child_cloud_environment_pause_vs_delete.Rmd", : jhudsl/AnVIL_Template
+## was not found in GitHub. Borrow chapter does not work with private
+## repositories. Please check that the repository exists and is public.
+```
+
+
+
 
 Cloud computing costs are based on the amount of time you use the computing resources, so it's important to clean up after yourself when you're done, and not just leave the computers running.
 
