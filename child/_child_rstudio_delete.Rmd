@@ -1,5 +1,20 @@
+```{r, include = FALSE}
+if (!exists("AnVIL_module_settings")) {
+  AnVIL_module_settings <- list()
+}
+if (is.null(AnVIL_module_settings$include_preface)) {
+  AnVIL_module_settings$include_preface = FALSE
+}
+if (is.null(AnVIL_module_settings$include_warning)) {
+  AnVIL_module_settings$include_warning = TRUE
+}
+```
 
-1. Pausing your cloud environment only temporarily stops your work. When you are ready to delete the cloud environment, click on the RStudio icon on the right-hand side and select “Settings”.  If you don’t see this icon, you may need to scroll to the right.
+`r if (AnVIL_module_settings$include_preface) {'When you are done with an analysis (or will be taking a long break), you should "delete" your cloud environment to avoid ongoing costs. This will completely destroy your cloud environment, releasing the CPU and memory resources and (optionally) deleting your persistent disk. (If you do not delete your persistent disk, you will be charged an ongoing fee based on the size of the persistent disk.)'}`
+
+`r if (AnVIL_module_settings$include_warning) {':::{.warning}\n\nBefore deleting, **make sure to transfer any important files out of your cloud environment**. If there is anything you would like to save, copy it to another location, such as the Workspace bucket, GitHub, or your local machine, before deleting your cloud environment.\n\n:::'}`
+
+1. When you are ready to delete the cloud environment, click on the RStudio icon on the right-hand side and select “Settings”.  If you don’t see this icon, you may need to scroll to the right.
 
     ```{r, echo=FALSE, out.width = '100%', fig.alt='Screenshot of the Workspace page. The RStudio icon associated with the cloud environment is highlighted. The Settings button is also highlighted'}
 ottrpal::include_slide("https://docs.google.com/presentation/d/1eypYLLqD11-NwHLs4adGpcuSB07dYEJfAaALSMvgzqw/edit#slide=id.ge1182913a6_0_41")
@@ -26,3 +41,7 @@ ottrpal::include_slide("https://docs.google.com/presentation/d/1eypYLLqD11-NwHLs
 :::{.notice}
 You can also delete your cloud environment(s) and disk storage at https://anvil.terra.bio/#clusters.
 :::
+
+```{r, include = FALSE}
+AnVIL_module_settings <<- NULL
+```
