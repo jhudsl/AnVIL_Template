@@ -148,14 +148,49 @@ ottrpal::borrow_chapter(
 
 ## Deleting RStudio
 
+These instructions can be customized by setting the following variables in `AnVIL_module_settings` before running `ottrpal::borrow_chapter()`:
+
+- `include_preface`: (bool) whether or not to include a preface briefly explaining when and why you should delete your environment, and the consequences. Defaults to FALSE.
+- `include_warning`: (bool) whether to include a warning that files on your persistent disk will be lost. Defaults to TRUE.
+
+### With everything on
+
+```{r}
+AnVIL_module_settings <- list(
+  include_preface = TRUE,
+  include_warning = TRUE
+)
+```
+
 :::: {.borrowed_chunk}
 ```{r, echo = FALSE, results='asis'}
 ottrpal::borrow_chapter(
   doc_path = "child/_child_rstudio_delete.Rmd",
+  branch = "preface-rstudio-delete"
   repo_name = "jhudsl/AnVIL_Template"
 )
 ```
 ::::
+
+### With everything off
+
+```{r}
+AnVIL_module_settings <- list(
+  include_preface = FALSE,
+  include_warning = FALSE
+)
+```
+
+:::: {.borrowed_chunk}
+```{r, echo = FALSE, results='asis'}
+ottrpal::borrow_chapter(
+  doc_path = "child/_child_rstudio_delete.Rmd",
+  branch = "preface-rstudio-delete"
+  repo_name = "jhudsl/AnVIL_Template"
+)
+```
+::::
+
 
 ## Pausing vs. Deleting cloud environments
 
